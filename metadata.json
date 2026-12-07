@@ -1,5 +1,6 @@
 {
   "name": "Pekua",
-  "description": "Web application container for the Pekua repository.",
-  "requestFramePermissions": []
+  "description": "Android application container for the Pekua repository.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

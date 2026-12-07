@@ -1,11 +1,18 @@
-<div align="center">
+# Pekua
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Android application container (Kotlin & Jetpack Compose) for the imported `mahmudulhasantanjil12-spec/Pekua-` repository.
 
-  <h1>Built with AI Studio</h2>
+## Overview
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+The imported GitHub repository originally contained only a placeholder `README.md` with no application source files. This project provides a Material 3 Android starter workspace built with:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- **Kotlin** & **Jetpack Compose** (Material Design 3)
+- **Android Gradle Plugin 9.1.1** with built-in Kotlin support
+- **Target SDK 36** (`minSdk = 26`)
 
-</div>
+## Features
+
+- Displays the imported repository identifier (`mahmudulhasantanjil12-spec/Pekua-`) with one-tap clipboard copy
+- Shows Android container and SDK runtime status
+- Provides an expandable preview and raw source view of the imported `README.md`
+- Outlines next steps to add project source files or define new features

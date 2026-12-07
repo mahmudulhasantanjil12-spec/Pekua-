@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pekua</string>
+    <string name="banner_content_description">Pekua studio workspace illustration</string>
+    <string name="workspace_badge">ANDROID CONTAINER</string>
+    <string name="workspace_subtitle">Kotlin &amp; Jetpack Compose</string>
+    <string name="status_pill_ready">Runtime Ready</string>
+    <string name="repo_section_title">Imported Repository</string>
+    <string name="repo_identifier">mahmudulhasantanjil12-spec/Pekua-</string>
+    <string name="copy_repo_action">Copy repository slug</string>
+    <string name="repo_copied_message">Copied mahmudulhasantanjil12-spec/Pekua- to clipboard</string>
+    <string name="repo_notice_title">Repository Contains README Only</string>
+    <string name="repo_notice_body">The imported repository (mahmudulhasantanjil12-spec/Pekua-) only contained README.md with no application source files. Push your project files or describe what you would like to build next.</string>
+    <string name="runtime_section_title">Container Status</string>
+    <string name="runtime_label_framework">Target Framework</string>
+    <string name="runtime_value_framework">Jetpack Compose (Material 3)</string>
+    <string name="runtime_label_sdk">Target SDK</string>
+    <string name="runtime_value_sdk">Android 16 (API 36)</string>
+    <string name="runtime_label_source_state">Source State</string>
+    <string name="runtime_value_source_state">README.md only (awaiting source)</string>
+    <string name="readme_section_title">Included README.md</string>
+    <string name="readme_toggle_expand">Show README preview</string>
+    <string name="readme_toggle_collapse">Hide README preview</string>
+    <string name="readme_preview_heading">Built with AI Studio</string>
+    <string name="readme_preview_body">The fastest path from prompt to production with Gemini.</string>
+    <string name="readme_raw_label">Raw README.md source</string>
+    <string name="next_steps_title">Next Steps</string>
+    <string name="next_step_push_title">Push existing source files</string>
+    <string name="next_step_push_desc">Add your project files to the repository so they can be compiled into this Android workspace.</string>
+    <string name="next_step_describe_title">Describe what to build next</string>
+    <string name="next_step_describe_desc">Share the screens, data models, and features you want in Pekua to start implementing them here.</string>
+</resources>
