@@ -1,0 +1,5 @@
+{
+  "name": "Pekua",
+  "description": "Web application container for the Pekua repository.",
+  "requestFramePermissions": []
+}
